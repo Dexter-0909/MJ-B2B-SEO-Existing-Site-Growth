@@ -1,0 +1,4 @@
+interface:
+  display_name: "已有网站SEO增长规划Skill"
+  short_description: "用行业词库、企业资料与竞品原表规划已有外贸网站的 SEO 增长"
+  default_prompt: "使用 $b2b-seo-existing-site-growth，为我的已有外贸网站生成有证据的 SEO 增长计划。"
